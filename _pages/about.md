@@ -27,13 +27,16 @@ My research focuses on natural language processing and machine learning. My rese
 
 ### First-author Papers
 - **SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond** (2025, Arxiv)  
-  *Junteng Liu*, Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He
+  *Junteng Liu*, Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He  
+  [[GitHub](https://github.com/Vicent020/SynLogic)]
 
 - **On the Perception Bottleneck of VLMs for Chart Understanding** (2025, Arxiv)  
-  *Junteng Liu*, Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He
+  *Junteng Liu*, Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He  
+  [[GitHub](https://github.com/Vicent020/Vision4Chart)]
 
 - **On the Universal Truthfulness Hyperplane Inside LLMs** (EMNLP 2024)  
-  *Junteng Liu*, Shiqi Chen, Yu Cheng, Junxian He
+  *Junteng Liu*, Shiqi Chen, Yu Cheng, Junxian He  
+  [[GitHub](https://github.com/Vicent020/Universal_Truthfulness_Hyperplane)]
 
 ### Co-authored Papers
 - **In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation** (ICML 2024)  

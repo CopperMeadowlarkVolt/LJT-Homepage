@@ -9,9 +9,3 @@ venue: 'Arxiv'
 paperurl: ''
 citation: 'Junteng Liu, Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He. (2025). &quot;On the Perception Bottleneck of VLMs for Chart Understanding.&quot; <i>Arxiv</i>.'
 ---
-
-## Abstract
-This paper investigates the perception bottleneck of Vision-Language Models (VLMs) when performing chart understanding tasks, identifying key limitations and proposing solutions.
-
-## Links
-- [GitHub Repository: Vision4Chart](https://github.com/Vicent0205/Vision4Chart)

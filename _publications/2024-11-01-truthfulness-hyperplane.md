@@ -9,9 +9,3 @@ venue: 'EMNLP 2024'
 paperurl: ''
 citation: 'Junteng Liu, Shiqi Chen, Yu Cheng, Junxian He. (2024). &quot;On the Universal Truthfulness Hyperplane Inside LLMs.&quot; <i>Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing (EMNLP)</i>.'
 ---
-
-## Abstract
-This paper explores the existence of a universal truthfulness hyperplane inside Large Language Models, providing insights into model interpretability and truthfulness.
-
-## Links
-- [GitHub Repository: Universal_Truthfulness_Hyperplane](https://github.com/Vicent0205/Universal_Truthfulness_Hyperplane)

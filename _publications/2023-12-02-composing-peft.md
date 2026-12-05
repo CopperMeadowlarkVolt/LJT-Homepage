@@ -9,6 +9,3 @@ venue: 'NeurIPS 2023'
 paperurl: ''
 citation: 'Jinghan Zhang, Shiqi Chen, Junteng Liu, Junxian He. (2023). &quot;Composing Parameter-Efficient Modules with Arithmetic Operations.&quot; <i>Proceedings of the 37th Conference on Neural Information Processing Systems (NeurIPS)</i>.'
 ---
-
-## Abstract
-This paper explores composing parameter-efficient modules using arithmetic operations, enabling more flexible model adaptation.
